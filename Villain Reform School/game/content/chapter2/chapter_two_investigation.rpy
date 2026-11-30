@@ -3318,7 +3318,7 @@ label chapter2_investigation_yoku_loop:
 
     hide yoku
 
-    $ fake_reveal_panel(1, "panel2", ch1_p1panel2)
+    $ fake_reveal_panel(1, "panel2", ch2_p1panel2)
 
     $ current_i_page = 1
 

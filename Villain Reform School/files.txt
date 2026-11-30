@@ -39,12 +39,16 @@ audio\73678__daytripper__tollbell.ogg
 audio\752275__ienba__magic-reveal.ogg
 audio\80929__bennstir__door-slam-2.ogg
 audio\823594__happypizzabread__game-ui-sfx-practice-9.ogg
+audio\848683__al3x-k__sfx_chair_scrape_02.ogg
+audio\banana hits face 1.ogg
 audio\burry1.ogg
 audio\burry2.ogg
 audio\car sedan door open 1.ogg
 audio\car sedan door shut 1.ogg
 audio\car_idling.ogg
 audio\car_inside.ogg
+audio\choke.ogg
+audio\fall.ogg
 audio\Apex\prologue_2bfa7b67.ogg
 audio\Apex\prologue_a3d2a97d.ogg
 audio\Chisei\introduction_chisei_0709462f.ogg
@@ -1881,6 +1885,8 @@ content\charm\nanase_pathway.rpy
 content\charm\nanase_pathway.rpyc
 content\charm\rise_pathway.rpy
 content\charm\rise_pathway.rpyc
+content\charm\taiga_pathway.rpy
+content\charm\taiga_pathway.rpyc
 content\charm\uitto_pathway.rpy
 content\charm\uitto_pathway.rpyc
 content\charm\yoku_pathway.rpy
@@ -2083,6 +2089,7 @@ images\Backgrounds\hallway1.jpeg
 images\Backgrounds\hallway2.jpeg
 images\Backgrounds\mazeeyes.png
 images\Backgrounds\mazegoalwall.png
+images\Backgrounds\mazemidfight.png
 images\Backgrounds\mazerose.png
 images\Backgrounds\mazestuff1.png
 images\Backgrounds\mazestuff2.png
@@ -2148,9 +2155,11 @@ images\Chapter2\Ch2_Nurse1.png
 images\Chapter2\Ch2_Nurse2.png
 images\Chapter2\Ch2_Nurse3.png
 images\Chapter2\Ch2_RiseCloseup.png
+images\Chapter2\Ch2_RiseCloseup_zoom.png
 images\Chapter2\Ch2_RiseCrash.png
 images\Chapter2\Ch2_RiseReveal.png
 images\Chapter2\Ch2_RiseReveal2.png
+images\Chapter2\Ch2_RiseReveal2_zoom.png
 images\Chapter2\Ch2_RisesArena.png
 images\Chapter2\Ch2_Title.png
 images\Chapter2\Ch2_UittoMemory.png
@@ -2344,9 +2353,9 @@ images\Interactables\Maze\MazeForwardRightDark.png
 images\Interactables\Maze\MazeForwardRightPale.png
 images\Interactables\Maze\MazeForwardRightWarm.png
 images\Interactables\Maze\MazeForwardWall.png
+images\Interactables\Maze\MazeForwardWallDark.png
 images\Interactables\Maze\MazeForwardWallPale.png
 images\Interactables\Maze\MazeForwardWallWarm.png
-images\Interactables\Maze\MazeFowardWallDark.png
 images\Interactables\Maze\MazeLeft.png
 images\Interactables\Maze\MazeLeftDark.png
 images\Interactables\Maze\MazeLeftPale.png
@@ -2360,6 +2369,11 @@ images\Interactables\Maze\MazeRightDark.png
 images\Interactables\Maze\MazeRightPale.png
 images\Interactables\Maze\MazeRightWarm.png
 images\Interactables\Maze\Mazedeadend.png
+images\Interactables\Maze\map_frame.png
+images\Interactables\Maze\maze_observer.png
+images\Interactables\Maze\maze_observer_large.png
+images\Interactables\Maze\maze_tile.png
+images\Interactables\Maze\smoke.png
 images\Pathways\HPath.png
 images\Pathways\HPath2.png
 images\Pathways\JPath.png
@@ -2549,17 +2563,29 @@ images\Sprites\MaiMai\MMO.png
 images\Sprites\MaiMai\MMSmile.png
 images\Sprites\MaiMai\MMfrown.png
 images\Sprites\Mariko\2.png
+images\Sprites\Mariko\2_small.png
 images\Sprites\Mariko\3.png
+images\Sprites\Mariko\3_small.png
 images\Sprites\Mariko\3cry.png
+images\Sprites\Mariko\3cry_small.png
 images\Sprites\Mariko\3injured.png
+images\Sprites\Mariko\3injured_small.png
 images\Sprites\Mariko\4.png
+images\Sprites\Mariko\4_small.png
 images\Sprites\Mariko\4cry.png
+images\Sprites\Mariko\4cry_small.png
 images\Sprites\Mariko\4injured.png
+images\Sprites\Mariko\4injured_small.png
 images\Sprites\Mariko\4injuredcry.png
+images\Sprites\Mariko\4injuredcry_small.png
 images\Sprites\Mariko\Boss1.png
+images\Sprites\Mariko\Boss1_small.png
 images\Sprites\Mariko\Boss1cry.png
+images\Sprites\Mariko\Boss1cry_small.png
 images\Sprites\Mariko\Boss1injured.png
+images\Sprites\Mariko\Boss1injured_small.png
 images\Sprites\Mariko\Boss1injuredcry.png
+images\Sprites\Mariko\Boss1injuredcry_small.png
 images\Sprites\Mariko\Marikobase.png
 images\Sprites\Mariko\Marikocackle.png
 images\Sprites\Mariko\Marikocringe.png
@@ -2816,6 +2842,8 @@ New Assets\Fight\Black Haze 2.png
 New Assets\Fight\Black Haze.png
 New Assets\Fight\attack_hover.png
 New Assets\Fight\attack_idle.png
+New Assets\Fight\blank_button_idle.png
+New Assets\Fight\blank_hover.png
 New Assets\Fight\chatbox_enemy_arrow.png
 New Assets\Fight\chatbox_frame.png
 New Assets\Fight\chatbox_mariko_colour.png
@@ -2823,7 +2851,9 @@ New Assets\Fight\chatbox_mc.png
 New Assets\Fight\chatbox_mc_arrow.png
 New Assets\Fight\chatbox_mc_colour.png
 New Assets\Fight\defend_hover.png
+New Assets\Fight\defend_hover_2.png
 New Assets\Fight\defend_idle.png
+New Assets\Fight\defend_idle_2.png
 New Assets\Fight\enemy_hp_empty.png
 New Assets\Fight\enemy_hp_full.png
 New Assets\Fight\enemy_mp_empty.png
@@ -2910,6 +2940,7 @@ saves\1-4-LT1.save
 saves\1-5-LT1.save
 saves\1-6-LT1.save
 saves\2-1-LT1.save
+saves\2-2-LT1.save
 saves\_reload-2-LT1.save
 saves\auto-1-LT1.save
 saves\auto-10-LT1.save

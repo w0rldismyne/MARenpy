@@ -489,7 +489,7 @@ label chapter2_boss_battle_explore_loop:
     if rise_encounter <= 0 and current_maze[current_position] == empty_tile:
         $ rise_encounter = renpy.random.randint(8, 18)
         hide screen maze_minimap_display with dissolve
-        if encounter_type == 1 and encounter_questions > 0:
+        if encounter_type == 1 and (encounter_questions > 0 or rise_halfway == True):
             call chapter2_boss_battle_encounter1
         else:
             call chapter2_boss_battle_encounter2_initial
@@ -931,14 +931,3 @@ label rise_post_vulnerable:
 
 #label ch2_rise_turn:
 #    return
-
-#screen ch2_boss_sandbox_actions:
-    # Ask questions -> wrong answer depletes Jona's mp
-    # Event counter, events will always fire near the exit
-    # Ask questions -> damages Jona's MP -> correct answer restores Jona's MP
-    # Rise will never fly down, Rise will only fly down during the last boss fight
-    # jona will heal nagen as well after the questions from the events are answered correctly
-    # if jona's mp ever hits 0 automatic game over
-    # jona will provide hints maybe more detailed after finishing the event questions
-    # only 1 eye wall in phase 2
-    # around 4 events for the questions in phase 2
