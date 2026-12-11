@@ -4,7 +4,7 @@ label chapter2_interrogation:
     scene backgroundroof
 
     "The person responsible for this had to have close enough connections to the event to know my every move."
-    "They planted Jona's drawings around the school and tried to keep me busy by raising the students expectations of the dance through the power of rumors."
+    "They planted Jona's drawings around the school and tried to keep me busy by raising the students' expectations of the dance through the power of rumors."
     "They even tried to make sure I'd be distracted by other things during the event."
     "Thanks to Mariko, I think they were trying to be more careful about doing things in secret, but their note was sloppy."
     "I have everything I need to prove who did it."
@@ -124,7 +124,7 @@ label chapter2_interrogation_a:
     n "No, you're right."
     n "Except, I wonder where they got this paper from?"
     n "Jona's sketchbook went missing for a while."
-    n "It's be nice if we could get him a backup."
+    n "It'd be nice if we could get him a backup."
     
     show rise disappointed
     
@@ -436,11 +436,11 @@ label chapter2_interrogation_2:
             r "I wanted to change the date after I realized it fell on the anniversary of an event I used to go to."
             r "You were the one that said it was set in stone."
 
-            n "Yeah, like reverse psychology thing."
+            n "Yeah, but you knew that'd be the case."
 
             show rise frown
 
-            r "No, like a regular psychology. I asked you to change the date, and you said there was nothing you could do."
+            r "I asked you to change the date, and you said there was nothing you could do."
             r "It makes me wonder if you are doing this investigation for attention."
 
             "Damn it, I don't know what else to do."

@@ -102,6 +102,7 @@ image backgroundMansion        = "Backgrounds/Mansion.jpg"
 image backgroundgym            = "Backgrounds/gym.jpg"
 image backgroundyoffice        = "Backgrounds/yoffice.jpg"
 image backgroundmazemidfight   = "Backgrounds/mazemidfight.png"
+image backgroundKarmicGladiator = "Backgrounds/KarmicGladiator.png"
 ### Character Sprites ###
 
 #Koe
@@ -607,6 +608,7 @@ image backgroundNPath = "Pathways/NPath.png"
 image backgroundYPath = "Pathways/YPath.png"
 image backgroundDisc1 = "Prologue/disclaimer.png"
 image backgroundDisc2 = "Prologue/disclaimer2.png"
+image NCPoster = "Chapter2/NCPoster.png"
 
 #Hiros Flashbacks
 image flashback_ch1_1 = "Chapter1/HFB1.jpg"

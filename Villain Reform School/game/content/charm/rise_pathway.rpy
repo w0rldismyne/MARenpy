@@ -9,8 +9,10 @@ label RiseVisit:
         jump Rise3
     elif rTurn == 3:
         jump Rise4
-    else:
+    elif rTurn == 4:
         jump Rise5
+    else:
+        jump RiseF
 
 label Rise1:
     scene backgroundpond
@@ -48,7 +50,7 @@ label Rise1:
             r "Or would that be too many lies to keep track of?"
             n "I'm not-"
             show rise disappointed
-            r "I told you, my father funded the research you were involved with. I know the difference between 'sick' and 'preoccupied'. If you would rather not discuss it, just tell me. I despise lying." (8)
+            r "I told you, my father funded the research you were involved with. I know the difference between 'sick' and 'preoccupied'. If you would rather not discuss it, just tell me. I despise lying."
             "I might as well have been a rat sitting at the table."
             hide rise
         "My mom wouldn't let me.":
@@ -84,6 +86,7 @@ label Rise1:
             r "Your name came up, of course, as someone who was always absent."
             n "Well, now that I know what they are, I wouldn't want to go."
             hide rise
+    $ rTurn += 1
     show rise frown
     r "How unfortunate. See, being at the top of the social ladder, there was nowhere but down for me to go."
     r "My parents were so terrified I would tarnish their reputation by marrying the wrong person, and yet here we are."
@@ -112,7 +115,7 @@ label Rise1:
     r "Whenever you are ready, feel free to find me and we shall try this again." 
     "Umm, excuse me?! The wind picks up, and all Rise cares about is rescuing her tea set from getting swept up with the table. My objections fall on deaf ears."
     hide rise
-    pass
+    return
 
 label Rise2:
     scene backgroundcafex
@@ -190,6 +193,7 @@ label Rise2:
             r "I never tried to make one of my own before, and it terrifies me how lost I have felt since coming here."
             r "What I can say is, I desperately want a place to belong to as well."
             hide rise
+    $ rTurn += 1
     show rise frown
     r "What do you think about the food?"
     n "It's fine."
@@ -216,7 +220,7 @@ label Rise2:
     n "Yes. I mean, yeah it's a little embarrassing, but you also literally have egg on your face."
     "I point on my chin and she quickly brushes it off. Red as a beet, she buries her head in her arms. All things considered, I think that went pretty well."
     hide rise
-    pass
+    return
 
 label Rise3:
     scene backgroundhall1
@@ -279,6 +283,7 @@ label Rise3:
             r "Oh, um... Do you want to get married?" 
             n "In highschool? Hell no."
             hide rise
+    $ rTurn += 1
     show rise surprised
     r "I'm bad at this, aren't I?" 
     "I've been trying to be nice, but maybe a blunt dose of reality would do her some good."
@@ -301,7 +306,7 @@ label Rise3:
     "I probably wait a little too long to leave, but it's hard to tell when the least awkward time to leave someone crying after getting rejected is."
     "I hope she's okay."
     hide rise
-    pass
+    return
 label Rise4:
     scene backgroundpond
     show rise frown
@@ -350,6 +355,7 @@ label Rise4:
             r "I already told you, my 'beauty' is fake. It just seems I am unable to maintain the ruse on my own."
             "I don't think I'll ever get her to listen to me. She'll just keep hearing what she wants to hear."
             hide rise
+    $ rTurn += 1
     show rise frown
     r "Not many people know this, but when applying for my Proficiency, my parents cited my charms as a reason they stayed together."
     r "In fact, they constantly reminded me of that. I figured my love would be enough to hold us together as well."
@@ -383,13 +389,13 @@ label Rise4:
     "I may not be ready to open up about that yet, but it's nice to understand someone like this."
     "I spent far too long worrying what would happen once my Proficiency failed me."
     hide rise
-    pass
+    return
 label Rise5:
     scene backgroundpond
     "It's nice to take a break from running around once and a while."
     "Rise's been attacking preparation for the dance almost as much as I have, so it's given us something superficial to talk about."
     "Anytime I broach the subject of her switching classes, she gets sad. I thought she was excited about it, but I guess it is starting over from scratch."
-    if dateRise = True:
+    if dateRise == True:
         "We're going to the dance together, but she may be forcing herself to go since we've put so much time into the event."
     else:
         "I wonder if she has friends she's going to the dance with. Now that I think about it, she's spent a lot of her time planning."
@@ -422,7 +428,7 @@ label Rise5:
             show rise frown
             n "You mentioned it being between me and someone your parents hated. Who was the other guy?"
             r "Yoku. Though I am sure you have noticed he has no interest in me now that my family is utterly powerless."
-            if $yRep >= 3:
+            if yRep >= 3:
                 show rise surprised
                 n "That's not true. He's working on some dumb song you asked him to write."
                 r "Are you serious?! We were children! Playing a song with 'every instrument' is literally impossible."
@@ -500,6 +506,7 @@ label Rise5:
             $ dateYoku = False
             $ dateMu = False
             $ dateTaiga = False
+    $ rTurn += 1
     show rise
     "She pushes the cup toward me. Whatever is inside is bright blue."
     r "It made me think of you. I hope you like it. I have matcha with me if you do not."
@@ -533,4 +540,6 @@ label Rise5:
     n "You think this is funny now, wait until I remind you in a decade you said this to me with a straight face." 
     "I have definitely made a powerful ally."
     hide rise
-    pass
+    return
+label RiseF:
+    "As much as I want to, I can't see Rise right now."

@@ -31,10 +31,10 @@ label Momoko1:
     mh "Were you trying to go for midlife crisis black?"
     n "Haha, very funny."
     "She takes my pencil away from me. "
-    show momoko talk
+    show momoko talk1
     mh "I'm trying to figure out what dye to make you, dork. Isn't that why you're sitting in here?"
     n "No, I just wanted to hang out."
-    show momoko surprise
+    show momoko surprised
     mh "Really? Wouldn't you rather hang out with your other friends?"
     n "Uitto doesn't like when I work on other things around her, Hiro's too distracting, and Jona says I'm too much of a distraction when he's trying to work." 
     "Somehow, all of them are already behind." 
@@ -88,6 +88,7 @@ label Momoko1:
             mh "But it didn't make me happy. I mean, look at us now. Our parents, those teachers; none of them are around to care anymore."
             mh "It was pointless people pleasing." 
             "I know she's talking about herself, but it still stings."
+    $ mhTurn += 1
     show momoko sad talk
     mh "I spent my whole life trying to be invisible."
     show momoko sad
@@ -97,9 +98,9 @@ label Momoko1:
     n "Are you okay?"
     "I can't put my finger on it, but something about the way she's talking concerns me."
     "I don't remember anyone bullying her in school or anything, but she talks like everyone used to hate her. It's odd."
-    show momoko surprise
+    show momoko surprised
     mh "Oh yeah. Compared to before, I am much more... me. I feel like me as opposed to nothing, which is better."
-    show momoko base
+    show momoko
     mh "It's just a lil' surprising hearing about how other people felt about me."
     mh "It doesn't seem real. 'Cause like, I'd get why you'd think about me now, but then? Wild. You're such a nerd."
     n "Hey, if I wanted to be called a nerd for working on homework, I'd study with Uitto."
@@ -111,7 +112,7 @@ label Momoko1:
     show momoko worry
     mh "Yeah, but I want to do it right. What color were you actually going for?"
     "I pull out a ballpoint pen and scribble on the corner of my homework. She looks at it, then up at my hair and frowns."
-    show momoko talk
+    show momoko talk1
     mh "I see, so you put in the base color with no highlight. It would be easier to dye all your head one color."
     mh "Do you want to keep the streaks?"
     n "Only if you can find a dye that's my natural color."
@@ -188,7 +189,7 @@ label Momoko2:
             show momoko manic
             mh "OMG, that's right, you were sick like all the time. You're doing okay now?"
             "I'm not sure how to answer that."
-            show momoko talk
+            show momoko talk1
             mh "It's fine if you're not. Pretty sure everyone here feels like shit and is just too scared to talk about it."
             mh "I know it's hard to tell who's safe to talk to, but I'm here if you need someone to talk to."
             n "Thanks."
@@ -203,7 +204,7 @@ label Momoko2:
             show momoko sad talk
             mh "No, but I figured you at least trusted Hiro and the others. They care about you a lot."
             n "Well, yeah, I care about them too. I just meant in general, I try to keep my expectations low."
-            show momoko talk
+            show momoko talk1
             mh "Okay edgelord, see how far that kind of thinking gets you."
             mh "Meanwhile, the rest of us will be honest about having standards and holding people to them."
             mh "Haven't you ever heard of fake it til' you make it?"
@@ -213,6 +214,7 @@ label Momoko2:
             mh "Case and point, these sad little hand laid streaks. Hmm, maybe I should've wrapped this."
             mh "It's drying out a little too much."
             "I feel like I've made a mistake."
+    $ mhTurn += 1
     show momoko surprised
     mh "Shit."
     n "What's shit? What did you do?!"
@@ -229,7 +231,7 @@ label Momoko2:
     mh "I can at least mask the roots for a week or so with this stuff."
     mh "It won't be perfect, but it'll look better than having your roots showing."
     n "But how did you know metal made it melt? You're using a bunch of harsh chemicals, couldn't that do it?"
-    show momoko talk
+    show momoko talk1
     mh "Naw, when chemicals burn hair it splits like a banana and gets all crinkly."
     "She shows me the end of one of my lost hairs."
     mh "Here you can see how it's wider and thinner than the untreated hair."
@@ -257,7 +259,7 @@ label Momoko3:
     mh "Anything I make either fries the hair or has a reaction to the metal."
     n "You know, it's cool if you can't do it. I can always get it redone at home. It's not that big of a deal." 
     "I'm pretty sure everyone can figure out I dye my hair just by looking at it."
-    show momoko talk
+    show momoko talk1
     mh "Too late, it's a point of pride now. I've made more complicated stuff with less before."
     mh "If I can only make one thing on purpose, what kind of genius would I be?"
     n "Yeah, I've been meaning to ask about that. You mentioned melting metal before. Was that on purpose, or was it an accident?"
@@ -305,6 +307,7 @@ label Momoko3:
             mh "I want to have something new to play with this year."
             n "Hey, I'm not your barbie doll."
             mh "Without bleach you can't be."
+    $ mhTurn += 1
     show momoko sad
     mh "It wouldn't bum me out so much if I was trying to invent something new or improve upon something that exists, but this?"
     mh "It's bleach, it's hair bleach, it's been around since the 1600s. If I'm really some great chemist, I should be able to make it easily." 
@@ -403,11 +406,12 @@ label Momoko4:
             mh "It should have scared me, thinking those things, but it didn't."
             mh "I just couldn't picture anything different. It was either every day being the same or letting myself fall into the hive mind."
             mh "Looking back, I could have died before inventing anything. At least now I've done something instead of nothing." 
+    $ mhTurn += 1
     show momoko angry talk
     mh "The strangest thing happened though, cause like, the world with that helmet on lost all color."
     mh "I couldn't smell anything other than my own face. My body wasn't in my control."
     mh "I could finally think, and I kept thinking of all the things I wished I could do."
-    show momoko talk
+    show momoko talk1
     mh "Like having fun hair, walking into one of those bath stores and smelling all bathbombs, holding someone's hand."
     mh "Or for once, just once, getting one of those fancy bakery cakes for my birthday instead of one from the grocery store."
     mh "Without anyone hanging over my shoulder telling me it was stupid, I realized those stupid things are what made me happy."
@@ -492,6 +496,7 @@ label Momoko5:
             mh "Nagen, I'm so sorry." 
             "I have cake in places there should not be cake. Something on my neck is burning and I just want to get a new set of clothes."
             "I can't even hide my disappointment at this point."
+    $ mhTurn += 1
     show momoko sad
     "I help Momoko clean up the mess."
     mh "The truth is, part of why I was freaking out was... The Karmic Gladiators offered me a spot after graduation." 
@@ -515,7 +520,7 @@ label Momoko5:
     "I'll have to work twice as hard so we can be heroes together."
     hide momoko
     return
-label Momoko6:
+label MomokoF:
     scene backgroundlab
     "Looks like Momoko's not here."
     return

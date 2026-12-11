@@ -53,7 +53,7 @@ label Kitsune1:
     k "A bird? Me? You're too kind." 
     "Am I?"
     k "Nagen, I know you're busy with other things, but I could use some help."
-    show kitsune talk
+    show kitsune talk1
     k "I think Kazz is patronizing me, and I'm not sure what to do."
     n "What do you mean?"
     show kitsune shocked
@@ -71,14 +71,17 @@ label Kitsune1:
     with Fade(0.5, 1.0, 0.5)
     scene backgroundstage
     with Fade(0.5, 1.0, 0.5)
+    show kitsune catty
     "I stand corrected."
     k "So, what do you think?"
     "It's like looking into the eyes of a starving child. She clearly wants me to like it, but I don't."
     "I was held hostage by social convention long after I had enough."
+    hide kitsune
     menu:
         "It's too long":
-            $krep +=1
+            $kRep +=1
             play sound "823594__happypizzabread__game-ui-sfx-practice-9.ogg"
+            show kitsune sulk
             k "By how much?"
             n "By fourteen songs."
             show kitsune teary
@@ -89,7 +92,7 @@ label Kitsune1:
             k "Okay, less songs, that's... reasonable, as much as I hate it."
             n "Welp, I think that's a decent jumping off point. Now if you'll excuse me-"
         "It's great":
-            $krep -=1
+            $kRep -=1
             play sound "752275__ienba__magic-reveal.ogg"
             show kitsune mad
             k "Not you too." 
@@ -103,6 +106,7 @@ label Kitsune1:
             "Anything's better than saying to her face that I hated the whole damn thing. She runs ahead and blocks the door."
             k "You promised!"
             n "I promised nothing. Don't make me be mean to you."
+    $ kTurn += 1
     show kitsune talk2
     k "Nagen, please, I'm not going to get any better if I don't hear what specific things I can change."
     n "Less costume changes."
@@ -138,7 +142,7 @@ label Kitsune2:
     "Kitsune is offstage for once, standing amongst the seats in deep contemplation."
     "She tilts her head left, then right, up, then behind her."
     "I do the same to see what she's looking at, but the place looks the same as last time."
-    show kitsune talk
+    show kitsune talk1
     k "Nagen, do you like movies?"
     n "Depends on the movie, but yeah."
     show kitsune smug
@@ -158,10 +162,10 @@ label Kitsune2:
     k "Other than the three clubs and the café, there's nothing to do other than read."
     k "Which, don't get me wrong, love reading, it's just not exactly a social activity."
     k "However, going to the theata' can be done with friends. Outfitting this place to play movies is the perfect way you can help me."
-
+    hide kitsune
     menu:
         "Why would I help you?":
-            $krep -= 1
+            $kRep -= 1
             play sound "752275__ienba__magic-reveal.ogg"
             show kitsune apathetic
             k "Hmm, let me think. That's right, it's your fault all of us are stuck here."
@@ -170,6 +174,7 @@ label Kitsune2:
             n "Would it kill you to at least ask first?"
             k "Will you help our fellow students and me by trying to make a screening setup?"
             k "Keeping in mind, if you don't, it will color how I vote in the future."
+            hide kitsune
             menu:
                 "No":
                 #pathwaylock
@@ -183,9 +188,9 @@ label Kitsune2:
                     show kitsune catty
                     k  "As expected of our student council president."
         "Why me?":
-            $krep +=1
+            $kRep +=1
             play sound "823594__happypizzabread__game-ui-sfx-practice-9.ogg"
-            show kitsune talk
+            show kitsune talk1
             k "Weren't you like, the tech guy?"
             k "You and Jona used to tear shit up and put it back together during lunch, but only the ones you messed with ever worked again."
             k "His just sort of looked neat."
@@ -202,13 +207,14 @@ label Kitsune2:
             show kitsune talk2
             k "Yeah, that's what's been stumping me too."
             k "I know a projector can work on a plain old bed sheet, but that doesn't help us with sound or y'know, projecting."
-            show kitsune talk
+            show kitsune talk1
             k "I'm sure there's old stuff around here that can be fixed up."
             k "That's where you come in. Tech is the unsung hero of the entertainment world after all."
             n "I mean, it's worth a shot."
             show kitsune smug
             k "Exactly."
             k "When the students find out you're trying to get a theater running out of the goodness of your heart, it's sure to win you some brownie points and me some fans."
+    $ kTurn += 1
     n "Are you sure this is going to work?"
     show kitsune talk2
     k "Oh yes, I've done a thorough survey of half the students. This movie thing will be a sure-fire hit."
@@ -240,7 +246,7 @@ label Kitsune3:
     show kitsune
     k "I grabbed anything that looked movie-like."
     "She tosses aside an internet safety video."
-    show kitsune talk
+    show kitsune talk1
     k "Guess I shouldn't be too surprised there's a lot of reference stuff here."
     n "I found a couple of things."
     "There's a few random episodes of TV shows. They must have been pulled out of box sets to make it easier to lend out."
@@ -254,19 +260,20 @@ label Kitsune3:
     k "No, it's just a little too close to home for me. If we watch that, I will ugly cry."
     n "Isn't it about shoes?"
     "I didn't bother reading the back."
-    show kitsune cry talk
+    show kitsune cry talk1
     k "Well, yeah, but it's more the dad character in it."
     k "My dad used to just throw away things he didn't want me to have: books, shoes, clothes."
-    k "I don't really want to watch a movie where a guy like that just gets away with it.."
+    k "I don't really want to watch a movie where a guy like that just gets away with it."
+    hide kitsune
     menu:
         "That's fucked up":
             play sound "823594__happypizzabread__game-ui-sfx-practice-9.ogg"
-            $krep +=1
+            $kRep +=1
             n "Does he still do that?"
             show kitsune mad
             k "No, he doesn't do anything now."
             "Oh."
-            show kitsune sad talk2
+            show kitsune cry talk2
             k "It's fine. I mean it's not fine, but I don't miss him, that's for sure."
             k "He wouldn't have let me come here if he was alive."
             "She smiles a bitter smile."
@@ -277,7 +284,7 @@ label Kitsune3:
             "Remote, isolated, a small group of people he could charm into having power over. Seems like his kind of jam."
             k "So this is like, normal for you too. I, uh, kinda got used to being by myself, so a place this big and empty isn't that scary."       
         "The dad's the villain though":
-            $krep -=1
+            $kRep -=1
             play sound "752275__ienba__magic-reveal.ogg"
             n "How does he get away with what he does?"
             show kitsune sulk
@@ -296,6 +303,7 @@ label Kitsune3:
             k "People would get bored of it."
             n "Sounds pretty cool to me, but I get why you'd want to do something more with it." 
             "The more things you can do with your Proficiency, the better off you are."
+    $ kTurn += 1
     show kitsune cry talk2
     k "I wouldn't have been able to come here if he was still alive. I know I shouldn't be happy about it, but I guess a better word is relieved?"
     k "Like, I spent my whole life having to look over my shoulder and now I just... don't."
@@ -303,7 +311,7 @@ label Kitsune3:
     k "Do what?" 
     n "Stop being anxious about it?" 
     "My dad's been gone for over a year, but I still flinch anytime a door closes behind me."
-    show kitsune talk
+    show kitsune talk1
     k "Well, I had this list of everything I was going to do once I was on my own." 
     "She clicks her heels together."
     show kitsune
@@ -321,6 +329,7 @@ label Kitsune3:
     hide kitsune
     return
 label Kitsune4:
+    $ kTurn += 1
     scene backgroundstage
     "We have all the equipment we think we'll need to rig up the screening."
     "Kitsune's running around in flats so she can help out, but she refuses to lift anything heavier than fifteen pounds."
@@ -352,18 +361,19 @@ label Kitsune4:
     k "Rude."
     show kitsune
     "She laughs anyway."
+    hide kitsune
     menu:
         "What are you the worst at?":
-            $krep +=1
+            $kRep +=1
             play sound "823594__happypizzabread__game-ui-sfx-practice-9.ogg"
-            show kitsune talk
+            show kitsune talk1
             k "Ooo, that's a hard one. Dancing I guess, since I lack any choreography to learn? Or maybe hair styling?"
             k "I figured out how to do a pigtail and then got too scared to keep going."
             n "Okay, but you're good at those."
             show kitsune shocked
             k "Really? Well, that's reassuring. Compared to other people in the industry I am decidedly bad. I'd get read for my lashes alone."
             "Uitto did say people were cut throat in show biz."
-            show kitsune talk
+            show kitsune talk1
             k "What about you?"
             n "Writing. It's really easy for me to accidentally repeat stuff I've already heard. I couldn't do the sort of stuff Chisei does."
             show kitsune mad
@@ -371,7 +381,7 @@ label Kitsune4:
             show kitsune smug
             k "I guess my style is living proof."
         "About that scam...":
-            $krep -=1
+            $kRep -=1
             play sound "752275__ienba__magic-reveal.ogg"
             show kitsune mad
             k "Ugh, it was awful. Like two hundred for a head shot awful."
@@ -407,6 +417,7 @@ label Kitsune4:
             n "So you got started out of spite?"
             show kitsune talk2
             k "No, and you're not becoming stuco president out of spite, are you? Never forget, Nagen; I got your number."
+    $ kTurn += 1
     "I sort through the collection of unidentified wires. Somewhere in the black spaghetti are the right power cords and adapters."
     "The projector we found won't work with Kazz's computer, but the Gamestation might if I jerry rig it right."
     show kitsune
@@ -451,6 +462,8 @@ label Kitsune5:
     k "Besides, you're the only one who came to see me. I want to give you a proper show, not just a teaser. That'll take more time." 
     n "So you'd rather hang out with me instead?"
     k "Yeah. Is that so weird?"
+    $ kTurn += 1
+    hide kitsune
     menu:
         "Confess":
             show kitsune shocked
@@ -466,7 +479,7 @@ label Kitsune5:
             "I probably made an idiot of myself. She seems scared."
             k "Why would going on a date with me make you nervous?"
             n "Cause I like you." 
-            if krep >= 3:
+            if kRep >= 3:
                 play sound "823594__happypizzabread__game-ui-sfx-practice-9.ogg"
                 show kitsune shocked
                 k "Really?" 
@@ -490,7 +503,7 @@ label Kitsune5:
                 hide kitsune
                 return
         "You're a good friend":
-            $ krep += 1
+            $ kRep += 1
             play sound "823594__happypizzabread__game-ui-sfx-practice-9.ogg"
             show kitsune shocked
             k "Who, me?" 
@@ -517,7 +530,7 @@ label Kitsune5:
             scene flashback_ch1_2
             "Was that what he was doing?"
             scene backgroundstage
-            show kitsune talk
+            show kitsune talk1
             k "I haven't had anyone to talk to about it, so I've been sort of sitting with it. I don't know what to do about it though."
             k "Do you think he'd like to go to something like this?"
             n "One hundred percent, but as friends. He's uh, mostly worried about having friends right now."
@@ -526,6 +539,7 @@ label Kitsune5:
             hide kitsune
             "The movie starts playing and everyone quiets down. It's one I've already seen, but I'm mostly here to be a part of something."
             "Even if it's smaller than I first thought."    
+            return
         "Yes": 
             show kitsune mad
             n "You've been scheming for the spotlight for so long. I didn't expect you to give it up."
@@ -539,3 +553,10 @@ label Kitsune5:
             "I guess this is the sort of friendship she's used to. Well, it's not like I told her to go away."
             "She decided to leave on her own. At least the movie is good."
             return
+label Kitsune6:
+
+    scene backgroundstage
+    show kitsune smug
+    k "Sorry Nagen, this is a private rehersal."
+    "Guess she's too busy today."
+    return

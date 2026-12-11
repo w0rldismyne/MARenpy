@@ -6,7 +6,7 @@ label chapter2_day1_event1:
     kk "Good morning, brotatos, and welcome to another amazing week at school. To get you in the mood, a request from the heart, it's Innuendo by Queen."
 
     "Leave it to Kazz to blast a whole rock opera first thing in the morning. I wish I could be that chipper this early."
-    "Unfortunately, I'm more akin to a zombie. Even a full weekend of rest wasn't enough to feel refreshed. Especially after what happened last week."
+    "Unfortunately, I'm more akin to a zombie. Even a full weekend of rest wasn't enough to feel refreshed, especially after what happened last week."
     "Mariko... she got her instructions from someone. Could it be someone at this school? It'd make the most sense, but where could they be hiding?"
     "I roll over and check the time. If I don't get up soon, I'll be late for my first unofficial student council meeting."
 
@@ -121,7 +121,7 @@ label chapter2_day1_event1:
 
     y "....."
 
-    "He practically has his back to her. Was it something she said?"
+    "Yoku practically has his back to her. Was it something she said?"
 
     hide yoku
     show hiro at right
@@ -478,6 +478,7 @@ label chapter2_charm:
     
     sa "If any of you are irritated by your assigned labels, that would be why. Quite frankly, we guessed."
     
+    play sound "444900_digestcontent_crowd-murmuring.ogg"
     "The room flies into an uproar. I guess that's what happens when you tell a room full of passionate people they aren't as special as they thought."
     
     show sato scold
@@ -490,7 +491,7 @@ label chapter2_charm:
     
     show sato impatient
     
-    sa "Being underestimated is in our blood, but it makes us silent killers. If you're discrete about the cords you have to play, you can work your way to the top."
+    sa "Being underestimated is in our blood, but it makes us silent killers. If you're discrete about the chords you have to play, you can work your way to the top."
     sa "Reveal your hand too soon and your strengths will become targets. Many a great Charisma Major found themselves thrown to the wolves over trivial matters."
     sa "You don't want to end up like Siren."
     
@@ -557,7 +558,7 @@ label chapter2_intel:
 
     mh "So, all these little scale things, if they're dry or damaged, won't let chemicals penetrate it the same way it will healthy hair."
 
-    "There's a small part of me that can't ignore she's teaching the class instead of Mr. Yaguchi. She basically had to beg him to sit in on her lectures."
+    "There's a small part of me that can't ignore she's teaching the class  Mr. Yaguchi. She basically had to beg him to sit in on her lectures."
     "Even then, he's ignoring her to work on other things. I know he claimed this is for us, but it really seems like he just wanted to get out of teaching us."
 
     hide momoko happy
@@ -994,7 +995,7 @@ label chapter2_day1_event2:
     show jona depressed
 
     j "No... there was nothing at our spot either."
-    j "Someone turned my pens into the teachers, but my sketchbook is gone."
+    j "Someone turned my pens in to the teachers, but my sketchbook is gone."
 
     hide jona depressed
     show jona frustrated
@@ -1033,7 +1034,7 @@ label chapter2_day1_event2:
 
     u "Why, what happened to you?"
 
-    n "The student council went from planning a small party to well, this."
+    n "The student council went from planning a small party to, well, this."
 
     "I hand her a three page list of all the class rep's requests."
     "A lot of them contradict each other or are impossible."
@@ -1128,7 +1129,7 @@ label chapter2_day1_event2:
     u "But why bother with a warning at all?"
     u "At least last time there was a bounty, but this is deliberately vague."
 
-    n "No point in riling everyone up at the school now."
+    n "No point in riling everyone up at school now."
     n "If anyone was going to help them, they would've by now."
 
     hide uitto talk
@@ -1330,15 +1331,18 @@ label chapter2_day1_event3:
     hide hiro
     hide kietsu surprised
 
-    #[CG: Poster saying "Nothing matters. Waste time with us. ^ NC]
+    show NCPoster
 
-    show kietsu confused
-    show hiro grumpy at left
+    #[CG: Poster saying "Nothing matters. Waste time with us. ^ NC]
     
     n "That's mildly concerning."
 
     ki "There's no rules prohibitin' students from gatherin', but with everythin' goin' on, I agree it's concernin'."
     ki "I just wanted to make sure it wasn't a side project before I sent Setsu to investigate."
+
+    hide NCPoster
+    show kietsu confused
+    show hiro grumpy at left
 
     h "Investigate what? You just said it's not against the rules to do this."
 
@@ -1351,7 +1355,7 @@ label chapter2_day1_event3:
     hide hiro grumpy
     show hiro guilty at left
 
-    h "You're just going to scare people if you go around spying on people like this."
+    h "You're just going to scare people if you go around spying like this."
 
     n "People are already scared, Hiro. We're trying to make things better, but if the party doesn't work..."
 
@@ -1439,7 +1443,7 @@ label chapter2_day1_event3:
     show kietsu confused at left
     show hiro guilty
 
-    n "Kietsu, I'll look into it. They probably didn't come to us because there aren't any club slots open."
+    n "su, I'll look into it. They probably didn't come to us because there aren't any club slots open."
 
     ki "I suppose that's fair. If you find anythin', please let me know. I'll be off, don't wanna miss dinner."
 
@@ -1910,14 +1914,14 @@ label chapter2_day2_event3:
     "She laughs."
 
     Nurse "Hun, you were fine. Your dad was the problem. He had a list of who was allowed to take care of you. He even had hidden cameras in the room."
-    Nurse "The guy fired me for holding your hand without gloves on. No one blamed you for being grumpy when you had a six foot helicopter hovering around you twenty-four seven."
+    Nurse "The guy fired me for holding your hand without gloves on. No one blamed you for being grumpy when you had a six foot helicopter hovering around you 24/7."
     Nurse "Sorry, not my place to speak ill of... of the dead. Holy peanuts."
 
     n "Yeah, I'm not with my family anymore. Am I okay to go yet?"
 
-    "She sets down her pen, looking directly at me. I don't like that look. That's the 'here are your options' look."
-
     scene backgroundCh2_Nurse3
+
+    "She sets down her pen, looking directly at me. I don't like that look. That's the 'here are your options' look."
 
     Nurse "You don't need that port anymore. Well, you never needed an implanted medical device, we both know that."
     Nurse "After we fix it up, it'll be fine for a while, but it's only a matter of time before it gives you problems again. Alternatively, over break, you could have it removed."
@@ -2745,6 +2749,8 @@ label chapter2_day3_event4:
         r "You are too smart to get stuck in your own head."
 
     else:
+        show rise 
+
         n "Hey, it's okay. I'm well aware things are getting out of hand, but we need something that will either meet expectations or bring them back down."
 
         "She looks out at the school grounds."
@@ -3233,7 +3239,7 @@ label chapter2_day5_event1:
     "I wake up and for a brief second, it feels like a normal day. Then Kazz's voice comes blasting through the clock radio."
     "I can barely focus on what he's saying. There's so many things I have to get done and barely enough time to do it and I still haven't talked to Jona about the picture I found."
     "My hands tremor. I know I need to eat, I need to get dressed, yet I feel like my shoe got caught in the tracks of an on-coming train."
-    "Instead of doing anything, I just sit, hoping it will pass. The minutes pass and all I can do now is fixate on how long I've been sitting here."
+    "Instead of doing anything, I just sit, hoping it will pass. The minutes all I can do now is fixate on how long I've been sitting here."
     "Am I going to be late to class?"
 
     "A loud knock of metal on metal startles me back to reality."
@@ -3395,6 +3401,7 @@ label chapter2_day5_event2:
     menu:
         "Yes":
             $ rRep + 1
+            $ date = True
             $ dateRise = True
             $ dateNanase = False
             $ dateMomoko = False
@@ -3404,9 +3411,10 @@ label chapter2_day5_event2:
             $ dateMu = False
             $ dateTaiga = False
             
-            "She smiles and breathes a sigh of relief."
-
+ 
             show rise smile
+
+            "She smiles and breathes a sigh of relief."
 
             r "Wonderful! If only there was a flower shop nearby, we would be able to wear something that matched."
 
@@ -3457,17 +3465,17 @@ label chapter2_day5_event2:
 
             "She turns and leaves the cafe in a hurry."
         
-            show hiro smirk at left
+            show hiro smirk at right
 
             h "Well, aren't you popular?"
 
             n "Very funny, Hiro. I just don't want to go with someone just because they think they have to have a date."
             n "I'd rather go with someone who actually likes me."
 
-            show jona relaxed
-            show uitto serious at right
+            show jona relaxed at left
+            show uitto serious
             hide hiro smirk
-            show hiro suppress at left
+            show hiro suppress at right
 
             j "....."
 
@@ -3476,7 +3484,7 @@ label chapter2_day5_event2:
             j "I don't know, she was pretty sad when you said no."
 
             hide uitto serious
-            show uitto cringe at right
+            show uitto cringe
 
             u "Don't tell him that. There's no reason to make him feel guilty for a valid decision."
 
@@ -3487,9 +3495,9 @@ label chapter2_day5_event2:
 
     #Return to Main Branch
 
-    show jona relaxed
-    show hiro suppress at left
-    show uitto serious at right
+    show jona relaxed at left
+    show hiro suppress at right
+    show uitto serious
 
     h "Can we throw out this..."
 
@@ -3504,7 +3512,6 @@ label chapter2_day5_event2:
 
     "They gather the pile and shuffle off toward the trash cans. Uitto lingers behind."
 
-    hide uitto
     show uitto talk
 
     u "A date, hunh?"
@@ -4098,11 +4105,17 @@ label chapter2_checkuitto:
     #+Uittorep
 
     "I need to let Uitto know what Jona told me about that sketchbook. Maybe knowing what they were drawn for would help her feel better."
-    "I knock on her door and wait. She opens the door with puffy eyes."
+    "I knock on her door and wait."
+    
+    show uitto sad
+
+    "She opens the door with puffy eyes."
 
     n "Hey... can I come in?"
 
     "She nods and I enter. Her room is so plain compared to mine. Did she bring nothing from home?"
+
+    hide uitto
 
     scene backgroundCh2_CheckUitto
 
@@ -4196,6 +4209,11 @@ label chapter2_checkjona:
     n "She's not going to hate you, if that's what you're afraid of."
 
     "He gets up from the floor and grabs a piece of paper."
+
+    scene backgroundroom
+
+    show JonaDoodle
+
     "On one side, three hastily drawn stick figures, then an arrow pointing to a scribble filled silhouette like the ones from his drawing."
 
     j "... worse ..."
@@ -4206,6 +4224,10 @@ label chapter2_checkjona:
 
     "He sinks back down to the floor. He's breathing a little too heavy now. I look back at the diagram. Three people turning into some kind of monster."
 
+    hide JonaDoodle
+
+    scene backgroundCh2_CheckJona
+    
     n "There's no way this is going to happen."
 
     j "....."
@@ -4407,7 +4429,7 @@ label chapter2_day7_event2:
 
     n "I'm going, alright?!"
 
-    hide showma
+    hide shoma
     hide uitto 
     hide hiro
 
@@ -4608,7 +4630,7 @@ label chapter2_day7_event3:
 
             n "But if you wanna stand around with us, you're more than welcome to."
 
-            show nanase surprise
+            show nanase surprised
 
             nk "Really?"
 
@@ -4809,7 +4831,7 @@ label chapter2_day8_event1:
     scene backgroundroom
     play music "music/CryingOverYou.mp3"
 
-    "Today's the day of the dance, I should check in with the others before I get swept up in setting up."
+    "Today's the day of the dance, I should check in with the others before I get swept up in preparing for it."
 
     scene backgroundcafe
 
@@ -4942,7 +4964,7 @@ label chapter2_day8_event1:
             mh "Thanks."
 
             hide momoko
-        elif dateKitsune = True:
+        elif dateKitsune == True:
             play music "music/AndSo.mp3"
             "Kitsune had been busy up until the last minute trying to campaign for the queen of the dance."
             "She still made time to text me updates in between. Well, that and a list of expectations."
@@ -4980,7 +5002,7 @@ label chapter2_day8_event1:
             "I offer her an elbow and escort her in."
             
             hide kitsune
-        elif dateChisei = True:
+        elif dateChisei == True:
             play music "music/Unconditionally.mp3"
 
             "Chisei is already at the entrance waiting for me when I show up. I hope I didn't keep her waiting too long."
@@ -5025,7 +5047,7 @@ label chapter2_day8_event1:
 
             hide chisei
 
-        elif dateNanase = True:
+        elif dateNanase == True:
             play music "music/AndSo.mp3"
             "Nanase's collecting tickets at the entrance; people are slowly trickling in. Which is fine, I guess, but it's delaying my night. She looks nice in her vintage gown."
 
@@ -5093,7 +5115,7 @@ label chapter2_day8_event1:
         
             hide nanase
 
-        elif dateRise = True:
+        elif dateRise == True:
             play music "music/#28.mp3"
             "I get a string of texts."
 
@@ -5103,7 +5125,7 @@ label chapter2_day8_event1:
             r "Enjoy the party without me. I will try to attend as soon as I can.'"
 
             "Did I just get stood up?"
-        elif dateMu = True:
+        elif dateMu == True:
             play music "music/Unconditionally.mp3"
             "Mu comes to pick me up and walk me to the dance hall."
             "He's not all that dressed up actually; just a nice blazer and a plain mask and..."
@@ -5135,7 +5157,7 @@ label chapter2_day8_event1:
         
             hide mu
 
-        elif dateYoku = True:
+        elif dateYoku == True:
             play music "music/AndSo.mp3"
             show yoku bashful
 
@@ -5167,7 +5189,7 @@ label chapter2_day8_event1:
 
             hide yoku
 
-        elif dateTaiga = True:
+        elif dateTaiga == True:
             play music "music/Unconditionally.mp3"
 
             show taiga grin
@@ -5298,6 +5320,8 @@ label chapter2_day8_event1:
 
     n "Wait, weird how?"
 
+    hide uitto
+
     "Too late, she's already running."
 
     k "I don't care what she told you. I'm the only one here that cares about winning the crown. It's only fair I get it."
@@ -5305,7 +5329,6 @@ label chapter2_day8_event1:
 
     n "I-"
 
-    hide uitto
     hide kitsune
 
     "She runs off after Uitto. What should I do?"
@@ -5339,7 +5362,7 @@ label chapter2_day8_event1:
 
     n "We're standing around talking, that's- this is kinda it."
 
-    "He grin at me."
+    "He grins at me."
 
     n "No, nononono, you are not making me dance in public, no."
 
@@ -5427,7 +5450,7 @@ label chapter2_day8_event1:
         hide uitto
         hide ichita
 
-    scene backgroundCh2_HiroProm
+    scene backgroundparty
 
     kk "And for the king of the dance..."
 
@@ -5617,7 +5640,7 @@ label chapter2_day8_event2:
     hide hiro
     hide jona
 
-    scene backgroundstatic
+    scene backgroundKarmicGladiator
 
     a "Rise Kisaki. Despite not having a real proficiency, you were able to make the social elite grovel for your approval."
     a "It would be a shame to let such talents go to waste; that's why we'd like to give you a second chance."
@@ -5691,11 +5714,12 @@ label chapter2_day8_event2:
 
     scene backgroundstatic
     play music "music/VHS.mp3"
-    "The tape sputters to life. This time, Apex is sitting on a lavish throne with a masquerade mask."
+    "The tape sputters to life."
+    scene backgroundCh2_Apex
+    "This time, Apex is sitting on a lavish throne with a masquerade mask."
     "How did she- Did Rise draw inspiration from the tape or are we being watched in the school?"
 
 
-    scene backgroundCh2_Apex
     play music "music/#28.mp3"
 
     #IF Villian

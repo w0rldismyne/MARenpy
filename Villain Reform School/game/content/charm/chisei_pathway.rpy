@@ -102,7 +102,7 @@ label Chisei1:
             "She takes the stack of papers with her prosthetic and moves it over to one of the nearby tables, her clipboard forgotten."
             "With the table, she fans everything out again and starts rearranging everything."
             n "Sorry, I just didn't want to read anything without asking."
-            show chisei sad talk
+            show chisei sad talk1
             ch "You could have done that by letting me pick them up on my own."
             "Geez, what's her problem?"
     $ chTurn += 1
@@ -131,7 +131,7 @@ label Chisei2:
     scene backgroundlibrary
     "Chisei asked me to meet her in the library. She has a couple of colorful volumes squirreled away in the corner."
     "She takes out two identical looking ones and sets them on the table."
-    show chisei smile talk
+    show chisei smile talk1
     ch "Look! It is exactly the kind of thing we were looking for."
     ch "Fantasy so you get to have your escapism, and a parody so I can study comedy writing."
     n "We?"
@@ -223,10 +223,12 @@ label Chisei3:
     ch "I read ahead!"
     "We were only supposed to read the first three chapters."
     show chisei frown2
-    ch "I did not realize chapter four was so short, so I thought there was no harm in reading it and before I knew it, I was on chapter ten already. I apologize." (2)
+    ch "I did not realize chapter four was so short, so I thought there was no harm in reading it and before I knew it..."
+    ch "I was on chapter ten already. I apologize."
     n "I take it that's what the notebook is for?"
     show chisei scheme
-    ch "I would never spoil something for you, but I have so many thoughts and theories about what will happen next. I have no problem waiting until you catch up. It was my fault after all, but I have no one else to talk to about it!" (3)
+    ch "I would never spoil something for you, but I have so many thoughts and theories about what will happen next."
+    ch "I have no problem waiting until you catch up. It was my fault after all, but I have no one else to talk to about it!"
     hide chisei
     menu:
         "I'll catch up tonight":
@@ -329,7 +331,7 @@ label Chisei4:
     ch "No."
     "I take a seat beside her. Lately she's been relying on Mu and Ichita more to do little things."
     "It's not like her to be afraid to use her own hands."
-    "With the glass eyes of [insert statue name] all around us, it's not hard to imagine something else is out there as well."
+    "With the glass eyes of -insert statue name- all around us, it's not hard to imagine something else is out there as well."
     n "I flipped through the book before coming out here. If you're not caught up yet, I could read you where you left off, or something else."
     "Somewhere far back in my memory are things we read for school."
     "A few books Odori recommended, but no one had time to bother reading expect Jona."
@@ -357,7 +359,7 @@ label Chisei4:
             n "You saw me?"
             show chisei sad talk3
             ch "'It'll burn if we leave it like that', that is what you told the others when you pulled me out of line."
-            show chise frown1
+            show chisei frown1
             ch "No one else understood how liquid could burn a vein."
             hide chisei
             #[CG]
@@ -426,6 +428,7 @@ label Chisei4:
     show chisei
     n "Don't stop working on it. When we get back to school, we'll do a run through and you'll see what I'm talking about."
     hide chisei
+    return
 label Chisei5:
     scene backgroundstage
     default chiseiRomance = False
@@ -443,7 +446,7 @@ label Chisei5:
     show chisei frown1
     show hiro sassy
     h "You there. You're a local aren't you?"
-    show jona frustrated at left
+    show jona frustrated at right
     j "No."
     show hiro smug
     h "Perfect. I'm looking for a guide so I can experience the city authentically, but I need a more worldly guide."
@@ -453,7 +456,7 @@ label Chisei5:
     h "He was so upset when I turned him down, but I fear I don't have time to kill myself today. I'm booked solid."
     "Jona looks to me for direction, but it just adds to the character looking for an out."
     "Hiro holds out his palm, pretending there is a pile of gold. Jona finally checks his script and sighs."
-    show jona relaxed
+    show jona relaxed at right
     j "I guess."
     show chisei frown2 at left
     "We pause the scene. Next to me, Chisei has her hands clasped in front of her lips."
@@ -519,7 +522,7 @@ label Chisei5:
             ch "You cannot."
             "There's a cold anger in her eye, but her voice is neutral."
             ch "Nothing you do will change what happened and nothing I say will change how you feel about it."
-            show chise mad1
+            show chisei mad1
             ch "I have made peace with what I can and cannot do. You are the one who has failed to do that." 
             n "I didn't mean it like that."
             show chisei mad2
@@ -587,6 +590,7 @@ label Chisei5:
     hide chisei
     return
 label ChiseiF:
+    scene backgroundlibrary
     show chisei talk3
     n "Need a break from writing?"
     ch "Oh my, is that really the time?"

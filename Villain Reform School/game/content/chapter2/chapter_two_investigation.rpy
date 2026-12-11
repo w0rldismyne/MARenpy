@@ -50,16 +50,16 @@ label chapter2_investigation_chisei_loop:
                 
                 ch "Naturally."
 
-                $ date == True
-                $ dateRise == False
-                $ dateNanase == False
-                $ dateMomoko == False
-                $ dateKitsune == False
-                $ dateChisei == True
-                $ dateHiro == False
-                $ dateYoku == False
-                $ dateMu == False
-                $ dateTaiga == False
+                $ date = True
+                $ dateRise = False
+                $ dateNanase = False
+                $ dateMomoko = False
+                $ dateKitsune = False
+                $ dateChisei = True
+                $ dateHiro = False
+                $ dateYoku = False
+                $ dateMu = False
+                $ dateTaiga = False
 
                 hide chisei
 
@@ -93,19 +93,56 @@ label chapter2_investigation_chisei_loop:
 
             show chisei sad talk2
             
-            ch "I'm not sure what I could do."
+            ch "I am not sure what I could do."
             
             n "We could always use a hand cleaning up."
 
             show chisei smile
             
-            ch "I'll do my best."
+            ch "I will do my best."
 
             hide chisei
             
             jump chapter2_investigation_chisei_loop
         "Show Evidence":
             menu: 
+                "Nail Polish":
+                    show chisei smile talk1
+
+                    ch "Blush pink, it is a popular choice for the dance."
+                    ch "Everyone pooled together the colors they brought from home."
+                    ch "I didn't have anything to offer, but look!"
+
+                    "She has a pink nails with white tips."
+                    "The paint's intact."
+                    "I don't think she'd be able to fix them by herself if she ruined them."
+
+                    n "They're, uh, very nice."
+
+                    show chisei smile talk2
+
+                    ch "Right? In a group so small, being left out of things carries more weight."
+                    ch "It was kind of them to think of me at all."
+
+                    n "I meant the nails."
+
+                    show chisei surprise
+
+                    ch "Oh! That too."
+
+                    n "Who all was there?"
+
+                    show chisei talk2
+
+                    ch "Rei, Momoko, Nanase and Rise. Kitsune and Setsuna were invited as well, but I did not see them."
+
+                    n "No boys?"
+
+                    show chisei sad talk
+
+                    ch "Nanase requested us not to invite any."
+
+                    hide chisei
                 "Letters":
 
                     show chisei mad1
@@ -129,7 +166,7 @@ label chapter2_investigation_chisei_loop:
                     show chisei smile talk1
                     
                     ch "Ichita and Setsuna are the only people with a higher grade than me in English."
-                    ch "I can't imagine one of them would misspell something by accident."
+                    ch "I can not imagine one of them would misspell something by accident."
                     
                     hide chisei
 
@@ -151,6 +188,8 @@ label chapter2_investigation_chisei_loop:
                     "I didn't even think of that. There's a good chance he'll spend his entire winter break groping different sketchbooks until he finds an adequate replacement."
                     
                     hide chisei
+                    jump chapter2_investigation_chisei_loop
+                "Back":
                     jump chapter2_investigation_chisei_loop
         "Motive":
 
@@ -340,6 +379,8 @@ label chapter2_investigation_dyre_loop:
                     
                     hide dyre
 
+                    jump chapter2_investigation_dyre_loop
+                "Back":
                     jump chapter2_investigation_dyre_loop
 
         "Motive":
@@ -566,6 +607,8 @@ label chapter2_investigation_ichita_loop:
                     hide ichita
 
                     jump chapter2_investigation_ichita_loop
+                "Back":
+                    jump chapter2_investigation_ichita_loop
         "Motive":
 
             show ichita irritated
@@ -769,6 +812,8 @@ label chapter2_investigation_kazz_loop:
 
                     hide kazz
                     
+                    jump chapter2_investigation_kazz_loop
+                "Back":
                     jump chapter2_investigation_kazz_loop
         "Motive":
 
@@ -986,6 +1031,8 @@ label chapter2_investigation_kietsu_loop:
                     hide kietsu
                     
                     jump chapter2_investigation_kietsu_loop
+                "Back":
+                    jump chapter2_investigation_kietsu_loop
         "Motive":
             show kietsu talk
 
@@ -1111,16 +1158,16 @@ label chapter2_investigation_kitsune_loop:
             k "Um, yeah. Of course it's a yes."
             k "My dress is based on a white peacock, dress accordingly."
             
-            $ date == True
-            $ dateRise == False
-            $ dateNanase == False
-            $ dateMomoko == False
-            $ dateKitsune == True
-            $ dateChisei == False
-            $ dateHiro == False
-            $ dateYoku == False
-            $ dateMu == False
-            $ dateTaiga == False
+            $ date = True
+            $ dateRise = False
+            $ dateNanase = False
+            $ dateMomoko = False
+            $ dateKitsune = True
+            $ dateChisei = False
+            $ dateHiro = False
+            $ dateYoku = False
+            $ dateMu = False
+            $ dateTaiga = False
             
             # kdate = true, date = true, 
             jump chapter2_investigation_kitsune_loop
@@ -1228,6 +1275,8 @@ label chapter2_investigation_kitsune_loop:
                     
                     hide kitsune
 
+                    jump chapter2_investigation_kitsune_loop
+                "Back":
                     jump chapter2_investigation_kitsune_loop
         "Motive":
 
@@ -1411,6 +1460,8 @@ label chapter2_investigation_rei_loop:
                     hide rei
                     
                     jump chapter2_investigation_rei_loop
+                "Back":
+                    jump chapter2_investigation_rei_loop
         "Motive":
             
             show rei sad talk
@@ -1465,7 +1516,7 @@ label chapter2_investigation_rei_loop:
     
     n "What do you mean?"
     
-    "It's only Hiro and Jona that have been messed with, to my knowledge."
+    "It's only Hiro and Jona that have been messed with to my knowledge."
     show rei disappointed
 
     re "No one enjoys being around conflict, Nagen. Even if they aren't directly affected, it's still stressful to be around."
@@ -1620,7 +1671,9 @@ label chapter2_investigation_shoma_loop:
 
                     hide shoma
                     
-                    jump chapter2_investigation_shoma_loop             
+                    jump chapter2_investigation_shoma_loop    
+                "Back":
+                    jump chapter2_investigation_shoma_loop
         "Motive":
 
             show shoma manic
@@ -1708,16 +1761,16 @@ label chapter2_investigation_momoko_loop:
                 
                 n "Oh, okay."
 
-                $ date == True
-                $ dateRise == False
-                $ dateNanase == False
-                $ dateMomoko == True
-                $ dateKitsune == False
-                $ dateChisei == False
-                $ dateHiro == False
-                $ dateYoku == False
-                $ dateMu == False
-                $ dateTaiga == False
+                $ date = True
+                $ dateRise = False
+                $ dateNanase = False
+                $ dateMomoko = True
+                $ dateKitsune = False
+                $ dateChisei = False
+                $ dateHiro = False
+                $ dateYoku = False
+                $ dateMu = False
+                $ dateTaiga = False
 
                 hide momoko
             else:
@@ -1830,6 +1883,8 @@ label chapter2_investigation_momoko_loop:
                     
                     hide momoko
                     jump chapter2_investigation_momoko_loop
+                "Back":
+                    jump chapter2_investigation_momoko_loop
         "Motive":
 
             show momoko worry
@@ -1933,16 +1988,16 @@ label chapter2_investigation_mu_loop:
                 
                 "I wonder if he was thinking of skipping altogether. I hope I haven't put him on the spot by asking him like this."
                 
-                $ date == True
-                $ dateRise == False
-                $ dateNanase == False
-                $ dateMomoko == False
-                $ dateKitsune == False
-                $ dateChisei == False
-                $ dateHiro == False
-                $ dateYoku == False
-                $ dateMu == True
-                $ dateTaiga == False
+                $ date = True
+                $ dateRise = False
+                $ dateNanase = False
+                $ dateMomoko = False
+                $ dateKitsune = False
+                $ dateChisei = False
+                $ dateHiro = False
+                $ dateYoku = False
+                $ dateMu = True
+                $ dateTaiga = False
 
                 hide mu
 
@@ -2073,6 +2128,8 @@ label chapter2_investigation_mu_loop:
                     hide mu
 
                     jump chapter2_investigation_mu_loop
+                "Back":
+                    jump chapter2_investigation_mu_loop
 
         "Motive":
 
@@ -2194,16 +2251,16 @@ label chapter2_investigation_nanase_loop:
 
                 nk "Oh well. It'll be just us."
 
-                $ date == True
-                $ dateRise == False
-                $ dateNanase == True
-                $ dateMomoko == False
-                $ dateKitsune == False
-                $ dateChisei == False
-                $ dateHiro == False
-                $ dateYoku == False
-                $ dateMu == False
-                $ dateTaiga == False
+                $ date = True
+                $ dateRise = False
+                $ dateNanase = True
+                $ dateMomoko = False
+                $ dateKitsune = False
+                $ dateChisei = False
+                $ dateHiro = False
+                $ dateYoku = False
+                $ dateMu = False
+                $ dateTaiga = False
 
                 hide nanase
                 
@@ -2342,6 +2399,8 @@ label chapter2_investigation_nanase_loop:
                     hide nanase
 
                     jump chapter2_investigation_nanase_loop
+                "Back":
+                    jump chapter2_investigation_nanase_loop
         "Motive":
 
             show nanase irate
@@ -2458,16 +2517,16 @@ label chapter2_investigation_taiga_loop:
 
                 hide taiga
 
-                $ date == True
-                $ dateRise == False
-                $ dateNanase == False
-                $ dateMomoko == False
-                $ dateKitsune == False
-                $ dateChisei == False
-                $ dateHiro == False
-                $ dateYoku == False
-                $ dateMu == False
-                $ dateTaiga == True
+                $ date = True
+                $ dateRise = False
+                $ dateNanase = False
+                $ dateMomoko = False
+                $ dateKitsune = False
+                $ dateChisei = False
+                $ dateHiro = False
+                $ dateYoku = False
+                $ dateMu = False
+                $ dateTaiga = True
 
             else:
 
@@ -2569,6 +2628,8 @@ label chapter2_investigation_taiga_loop:
                     hide taiga
 
                     jump chapter2_investigation_taiga_loop
+                "Back":
+                    jump chapter2_investigation_taiga_loop
         "Motive":
 
             show taiga grumpy
@@ -2645,6 +2706,8 @@ label chapter2_investigation_rise:
     "She has a bunch of binders and calligraphy pens out with a huge pile of stuff in the middle."
     
     n "Why does no one ever use the art room?"
+
+    show rise surprised
     
     "She startles, a long glob of contact cement flying close to her hair."
     
@@ -2824,6 +2887,8 @@ label chapter2_investigation_rise_loop:
                     
                     hide rise
 
+                    jump chapter2_investigation_rise_loop
+                "Back":
                     jump chapter2_investigation_rise_loop
 
         "Motive":
@@ -3025,6 +3090,8 @@ label chapter2_investigation_setsuna_loop:
                     hide setsuna
 
                     jump chapter2_investigation_setsuna_loop
+                "Back":
+                    jump chapter2_investigation_setsuna_loop
 
         "Motive":
             
@@ -3176,16 +3243,16 @@ label chapter2_investigation_yoku_loop:
                 
                 y "Might as well."
 
-                $ date == True
-                $ dateRise == False
-                $ dateNanase == False
-                $ dateMomoko == False
-                $ dateKitsune == False
-                $ dateChisei == False
-                $ dateHiro == False
-                $ dateYoku == True
-                $ dateMu == False
-                $ dateTaiga == False
+                $ date = True
+                $ dateRise = False
+                $ dateNanase = False
+                $ dateMomoko = False
+                $ dateKitsune = False
+                $ dateChisei = False
+                $ dateHiro = False
+                $ dateYoku = True
+                $ dateMu = False
+                $ dateTaiga = False
 
                 hide yoku
 
@@ -3272,6 +3339,8 @@ label chapter2_investigation_yoku_loop:
                     
                     hide yoku
 
+                    jump chapter2_investigation_yoku_loop
+                "Back":
                     jump chapter2_investigation_yoku_loop
 
         "Motive":

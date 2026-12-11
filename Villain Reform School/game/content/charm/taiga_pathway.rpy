@@ -107,6 +107,7 @@ label Taiga1:
             show taiga sad talk1
             t "When I asked to go back to them, the case worker tried to say they 'lied' about being my family and I was just some stupid kid for believing them."
             t "It was like arguing with a robot." 
+    $tTurn += 1
     show taiga sad talk1
     n "Wait a minute, were you trying to guess the number earlier?"
     t "What else am I supposed to do? They took away my phone."
@@ -124,12 +125,13 @@ label Taiga1:
     n "Sort of?"
     "Can't say I'm the greatest multitasker, but I've also never tried to do something like this outside of exams."
     show taiga grimace
-    t "Why don't we get something to eat? If I'm keeping you up late, the least I can do is help you help me." (21)
+    t "Why don't we get something to eat? If I'm keeping you up late, the least I can do is help you help me." 
     "It doesn't really work that way, but I can only imagine how useless I'd feel watching someone try to help me."
     n "Sure, why not?"
     "Turns out I can't flip through visual memories and walk at the same time, and I'm a piss poor conversationalist to boot."
     "Still, it was nice to be able to do something for someone. I hope he'll be able to sleep better tonight."
     hide taiga
+    return
 label Taiga2:
     scene backgroundamp
     #[BG: Ampetheater Night]
@@ -217,12 +219,13 @@ label Taiga2:
             show taiga grin
             t "If you think that's something to be ashamed of, you just haven't met the right clown."
             "He winks and backs off before I can push him or think of a witty retort. Not sure which I wanted to do. He just laughs at me."
+    $tTurn += 1
     show taiga gasp
     "I look up at the trees with their wide branches."
     n "You know, Shoma has a bunch of fabric. Couldn't you use that to make an act with?"
     t "What, like aerial silks? I don't know if anyone would have something long enough to do that with."
     t "If he made something by stitching a bunch of stuff together, it could rip at the seams."
-    show taiga suspcious
+    show taiga suspicious
     t "Not exactly the thing you want to have happen while in the air." 
     n "Bummer."
     "It never hurts to ask. If nothing else, it could get added to the pile of stuff to order."
@@ -233,7 +236,7 @@ label Taiga2:
     show taiga
     t "Well, yeah. I figured if it was anywhere, it'd be in a memory from when things were normal." 
     "Well when he puts it like that, what I was doing sounds stupid."
-    show taiga suspicous
+    show taiga suspicious
     t "You'd rather remember the riots then what happened before them?"
     "I know the answer, but I also know how insane it'd sound to someone from outside of Guwon."
     "It doesn't help that he looks worried by the prospect."
@@ -242,6 +245,7 @@ label Taiga2:
     t "Are you okay?"
     "No. I don't think I am, but I can't tell him that. I panic. I run. I hope the next time I see him he won't bring it up again."
     hide taiga
+    return
 label Taiga3:
     scene backgroundcafe
     #[BG: Cafe Night]
@@ -289,7 +293,7 @@ label Taiga3:
             show taiga
             t "My folks wanted to help me find an act that I'd be good at and wouldn't be hell on my body later down the road, but they never forced me to do something for no reason like this place does."
             n "There's a reason. I don't like it, but there's a reason for it."
-            show taiga suspicous
+            show taiga suspicious
             t "You know something."
             "I wish I could tell someone about the deal."
             "Unfortunately, if a word of it gets back to any of my friends, that could ruin it for all of us."
@@ -330,10 +334,11 @@ label Taiga3:
             t "That's the lady that wanted to tear everything down?"
             n "Yeah, but because of what you said. People were suffering."
             "Only now we're falling back to what's familiar."
+    $tTurn += 1
     show taiga annoyed
     t "I've had a bunch of people who don't know my family try to tell me we did things 'wrong'."
     t "All I can find is that the way we live just doesn't fit in Guwon's weird proficiency-based boxes."
-    t "I thought I'd be surrounded by the same garbage here, but it doesn't look like they took the fight out of anyone." (16)
+    t "I thought I'd be surrounded by the same garbage here, but it doesn't look like they took the fight out of anyone."
     n "Definitely not. More of a restructuring period."
     n "Odori and Hiro were more of the solve-every-problem-with-hammers type. I'm far more strategic."
     t "Riiight. So what's the strategy now?"
@@ -358,7 +363,7 @@ label Taiga3:
     hide taiga
     menu:
         "Your vote":
-            show taiga suspcious
+            show taiga suspicious
             t "You're that certain you can find it that you'd gamble away a vote on it?" 
             n "Not necessarily gamble."
             n "More like mutual reciprocity, show that I'm willing to help and listen? Be a friend?"
@@ -373,9 +378,9 @@ label Taiga3:
     show taiga grimace
     t "I see, I see. Then how do I know you're not lying?"
     n "Hunh?"
-    show taig
+    show taiga
     t "How do I know you're actually trying to help and not saying you will because it's convenient for you?"
-    t "After all, it's not like I can see for myself if you're actually digging through your memories instead of saying you are." (25)
+    t "After all, it's not like I can see for myself if you're actually digging through your memories instead of saying you are."
     n "I mean, that'd be kind of boring to watch."
     "More importantly, I'd be so distracted, it'd be open season for anyone that would want to hurt me."
     "Not that he necessarily would, but it's not like I had much warning about Mariko."
@@ -383,6 +388,7 @@ label Taiga3:
     t "Try me."
     n "I- I'll think about it."
     hide taiga
+    return
 label Taiga4:
     #chapter 3 only
     scene backgroundlake
@@ -396,7 +402,7 @@ label Taiga4:
     n "Cool, cool."
     "Why am I so bad at this?"
     n "In that case, why don't we do something to take our minds off things?"
-    show taiga suspcious
+    show taiga suspicious
     t "Like what?"
     "Owls call out into the night."
     "It's lights out for the camp."
@@ -416,12 +422,12 @@ label Taiga4:
         "What happened?":
             $ tRep -= 1
             play sound "752275__ienba__magic-reveal.ogg"
-   
+        
             t "I told you, a tiger happened."
             n "But-"
             t "What more do you need to know?"
             t "My folks had one they trained for shows. She first figured out she was bigger than me, then that I wasn't a tiger around the time there was blood everywhere."
-            t "The only reason I'm alive is because she listened to me begging for her to let go." (6)
+            t "The only reason I'm alive is because she listened to me begging for her to let go."
             n "Really?"
             t "Yeah, and they killed her anyway."
             n "Cause she only listened to you?"
@@ -444,7 +450,7 @@ label Taiga4:
             t "Man, what am I going to do with so many little ones?"
         "Did you fight in the riots?":
             #Unlocks bonus interaction with Shoma)
-            t "Yeah. It didn't matter that I didn't go to school with you guys, I got scooped up with everyone else. I didn't get this from it, though." (13)
+            t "Yeah. It didn't matter that I didn't go to school with you guys, I got scooped up with everyone else. I didn't get this from it, though."
             #[If talked to Shoma first]
             if shoma_quest == True:
                 "This was the kid that saved Shoma's life."
@@ -486,6 +492,7 @@ label Taiga4:
                 n "Hunh?"
                 t "I noticed that kids with the helmets weren't attacking each other, so I put on a dud and pretended I was one of you guys until I could figure out what the hell was going on."
                 t "I still don't get it, but hey, I'm alive aren't I?"
+    $tTurn += 1
     "He shrugs and disappears into the water. A few seconds later, his head pops up."
     show taiga sad talk1
     t "Wh-what are you w-waiting f-f-for?" 
@@ -512,6 +519,7 @@ label Taiga4:
     ik "It's not safe to go in the water without someone on lifeguard duty. Drowning happens faster than you think."
     "We get lectured the rest of the way back to camp."
     hide taiga
+    return
 
 label Taiga5:
     scene backgroundroomn
@@ -543,13 +551,13 @@ label Taiga5:
     "I do now, it was some sitcom from the 90s."
     "It was the only thing on at 2AM that was remotely kid appropriate."
     "I didn't get any of the jokes, but at the time-"
+    scene background_NagenFB_CheckUp_Nurse
     n "No!"
     "They couldn't wait one hour, they had to put in another IV right then."
     Nurse "What colored shirts are they wearing?"
     "The needle gets closer."
     Nurse "Hey, Cash, I might need another hand."
     "Come on, where's the commercials already?!"
-    scene background_NagenFB_CheckUp_Nurse
     #[CGs, nurse with eyes]
     "Two more nurses come in."
     "They're going to hold me down again."
@@ -605,7 +613,7 @@ label Taiga5:
             #[CG clears]
             show taiga
             "I leave the memory as quickly as it came."
-            Phone "We're sorry, that number's not in service."
+            phone "We're sorry, that number's not in service."
             n "No... No that can't be it."
             n "I'll go back."
             show taiga gasp
@@ -648,6 +656,7 @@ label Taiga5:
             n "Hell no!"
             "I can feel the raised edges of his scar through his shirt."
             t "Yeah, me neither." 
+    $tTurn += 1
     show taiga
     t "You were wrong by the way. It wasn't boring."
     t "Your eyes, I could see what was happening in your eyes."
@@ -660,13 +669,14 @@ label Taiga5:
     n "Jona would love something like that."
     "Next time he tries to draw me, it'll be with big window eyes."
     hide taiga
+    return
 label Taiga6:
     #(Chapter 5, before going on the mission, with a maxed out rep)
     #(Characters: Nagen, Taiga, Taiga's Mom, Maimai)
     scene backgroundschoolnoon
     "I managed to convince Taiga to show up before noon."
     "It was hard to do so without spoiling the surprise."
-    show taiga suspcious
+    show taiga suspicious
     t "You mind telling me what this is all about?"
     n "Well, I decided to think outside the box a bit."
     n "I got to have one phone call home, so I cashed out a favor."
@@ -711,4 +721,4 @@ label Taiga6:
     return
 
 label TaigaF:
-    pass    
+    return   
