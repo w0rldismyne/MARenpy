@@ -285,7 +285,7 @@ label Uitto2:
             show Uittosadtalk
 
             u "You know, those shallow social responses you get when people don't have anything nice to say."
-            u "Sure, they'll tell you ‘I'm sorry to hear that', but that just means you're making them uncomfortable."
+            u "Sure, they'll tell you 'I'm sorry to hear that', but that just means you're making them uncomfortable."
 
             n "I heard rumors that Rosette wasn't the most wholesome venture."
 
@@ -325,7 +325,7 @@ label Uitto2:
 
             u "That doesn't make it suck any less. Besides, this isn't just about the class."
             u "My whole life, I've been the poster child for those idiots. I hated every minute of it."
-            u "I'd sooner take suppressors than live the rest of my life as a ‘Charm' Major."
+            u "I'd sooner take suppressors than live the rest of my life as a 'Charm' Major."
 
             n "Don't joke about that kind of stuff. Suppressors are evil as hell."
 
@@ -607,7 +607,7 @@ label Uitto3:
             hide uitto yell
             show uitto serious
 
-            u "I get acting isn't the most ‘respectable' of professions, but the least you could do is humor me for a few minutes."
+            u "I get acting isn't the most 'respectable' of professions, but the least you could do is humor me for a few minutes."
             u "Heaven knows I've done the same for you."
 
             hide uitto serious
@@ -645,7 +645,7 @@ label Uitto3:
     hide uitto serious
     show uitto cringe
 
-    u "Stop being ‘dramatic'. And I was like, ‘are you trying to be ironic, because it isn't cute'."
+    u "Stop being 'dramatic'. And I was like, 'are you trying to be ironic, because it isn't cute'."
     u "And they were serious. I just can't with those people. So I quit."
 
     n "You quit over that?"
@@ -781,7 +781,7 @@ label Uitto4:
             n "I couldn't live like that. I need to have a clear goal, something definitive to reach too."
             n "I can't be on test mode twenty-four seven, it's too draining."
 
-            u "Pfft, ‘test mode', really? You're such a nerd. But, I mean, I can see what you mean. At least with a test, you know when it's over."
+            u "Pfft, 'test mode', really? You're such a nerd. But, I mean, I can see what you mean. At least with a test, you know when it's over."
             u "It's not the same with performing. There's always an audience, even if it's just you."
 
             "I can kind of understand that. Growing up, my one goal was to make my father happy. It was a fruitless venture, but that didn't stop me from trying."
@@ -792,7 +792,7 @@ label Uitto4:
             hide uitto sad
             show uitto smile
 
-            u "The person who can use ‘philosophical' in casual conversation."
+            u "The person who can use 'philosophical' in casual conversation."
 
             "She laughs."
 
@@ -1177,7 +1177,7 @@ label Uitto5:
             hide uitto yell
             show uitto smirk
 
-            u "You are such a baby. ‘Oh no, I might catch emotion, make it stop'."
+            u "You are such a baby. 'Oh no, I might catch emotion, make it stop'."
 
             n "That's not-"
 
@@ -1190,7 +1190,7 @@ label Uitto5:
             hide uitto smirk
             show uitto sad
 
-            u "I'm never going to ‘clear my head' until I get out of here. That's why I need to leave."
+            u "I'm never going to 'clear my head' until I get out of here. That's why I need to leave."
 
             n "I already told you, that's a bad idea."
 
@@ -1214,7 +1214,7 @@ label Uitto5:
     n "What do you mean?"
 
     u "This whole rehab program. It was made so adults didn't have to make hard decisions about our punishments."
-    u "Truly ‘good' kids like Hiro will have no problems making it through the system, but I... Is it too late for me?"
+    u "Truly 'good' kids like Hiro will have no problems making it through the system, but I... Is it too late for me?"
 
     n "Woah no, that's..."
 
@@ -1222,7 +1222,7 @@ label Uitto5:
     show Uittosadtalk
 
     u "No one's been able to give me a straight answer. When people talk about the girls from Rosette... they don't understand everything that led up to it."
-    u "I hear them referred to as the druggie or the dead one and I remember Renge begging me to drop out before it was ‘too late'..."
+    u "I hear them referred to as the druggie or the dead one and I remember Renge begging me to drop out before it was 'too late'..."
     u "I should have listened to her sooner. If I did, maybe then I'd-"
 
     n "You're not doomed. I know it's exhausting to keep fighting against peoples' perception of you, but you can't give up."

@@ -80,7 +80,7 @@ label Chisei1:
             $ chRep += 1
             play sound "823594__happypizzabread__game-ui-sfx-practice-9.ogg"
             show chisei
-            n "Is this… Are you writing down where all the sections went?"
+            n "Is this... Are you writing down where all the sections went?"
             show chisei smile
             ch "I am trying. I fear many of the sections have been split up arbitrarily, but the books have not gone too far."
             ch "I imagine once we have an idea of where everything used to be, it will be easier to sort them accordingly."
@@ -552,7 +552,7 @@ label Chisei5:
         show chisei smile talk1
         ch "I will be cheering for you, Nagen." 
         show chisei smile talk2
-        ch "Nagen… may I ask one more thing. Why do you like me so?"
+        ch "Nagen... may I ask one more thing. Why do you like me so?"
         n "What do you mean?"
         ch "Some people, even if they do not mean to, think of me as doll-like to put it kindly."
         show chisei sad talk2

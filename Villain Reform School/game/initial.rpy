@@ -919,7 +919,7 @@ label start:
                 "Tape Found + Ch2Day8Event2":
                     jump chapter2_day8_event2
         "Chapter Three":
-            return
+            jump chapter_three
         "Sandbox":
             jump sandbox
 

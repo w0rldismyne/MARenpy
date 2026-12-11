@@ -471,7 +471,7 @@ label Mariko3P:
 
     m "I'm sorry, I just never dreamed you'd look so ridiculous."
 
-    n "Key word here is ‘pain'. I can't get up."
+    n "Key word here is 'pain'. I can't get up."
 
     m "Oh geez. Here let me help you."
 
@@ -655,7 +655,7 @@ label Mariko3P:
 
     m "I mean it seems like every pair of pants you own are either too tight or obviously not made for you."
 
-    n "Hey I don't need to be lectured by the queen of ‘oh yeah, I forgot it was lunch'."
+    n "Hey I don't need to be lectured by the queen of 'oh yeah, I forgot it was lunch'."
 
     hide mariko judge
     show mariko

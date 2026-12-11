@@ -596,7 +596,7 @@ label chapter1_investigation_kazz:
     scene backgroundhide
 
     "It takes a while to track down Kazz."
-    "Everyone I‘ve talked to has seen him running all over campus."
+    "Everyone I've talked to has seen him running all over campus."
     "When I finally find him, he's lying on the ground with his arms shoved under a broken couch."
 
     n "What are you doing down there?"

@@ -63,6 +63,7 @@ init python:
 define c_chapter_prologue = 0
 define c_chapter_one = 1
 define c_chapter_two = 2
+define c_chapter_three = 3
 
 # Investigation Panels Constants
 define c_i_hidden = -1

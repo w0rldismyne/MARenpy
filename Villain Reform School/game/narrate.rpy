@@ -158,7 +158,7 @@ label chapter2_investigation_narration:
     $ renpy.restart_interaction()
 
     if i_chapter_layouts[current_chapter][current_i_page]["panel6"].display == ch2_p1panel6i:
-        "Then they placed a hair from a different student to frame them… but why?"
+        "Then they placed a hair from a different student to frame them... but why?"
         "Couldn't they just removed the hair they dropped and keep it perfectly anonymous?"
         "Or removed their hair and only left behind the false lead?"
 

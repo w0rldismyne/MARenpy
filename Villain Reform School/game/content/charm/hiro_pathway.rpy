@@ -240,7 +240,7 @@ label Hiro1:
 
             n "Say what?"
 
-            h "Say ‘Hiro I need your help'."
+            h "Say 'Hiro I need your help'."
 
             hide hiro smug
             show hiro happy
@@ -296,7 +296,7 @@ label Hiro1:
 
             n "I told you, it's nothing."
 
-            h "It's not nothing. You never ask something just ‘cause. What is it?"
+            h "It's not nothing. You never ask something just 'cause. What is it?"
 
             n "I already told you."
 
@@ -705,7 +705,7 @@ label Hiro3:
             h "That's not what I meant."
             h "I mean, like, making the right decision is hard. I don't want to mess this up."
 
-            n "There is no such thing as ‘the right' decision, just my decision."
+            n "There is no such thing as 'the right' decision, just my decision."
             n "Whether or not people agree with it is not my problem."
             n "You'll sleep a lot better at night if you accept that."
 
@@ -808,7 +808,7 @@ label Hiro3:
 
             h "Yeah... but it's not going to fix anything."
 
-            n "We'll keep that as a plan ‘B'."
+            n "We'll keep that as a plan 'B'."
             
             hide hiro
     

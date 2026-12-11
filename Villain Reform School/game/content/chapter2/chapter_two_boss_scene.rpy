@@ -244,6 +244,8 @@ label chapter2_boss_battle_midfight_scene:
 
 label chapter2_boss_battle_tile_event1:
 
+    show rise boss guard talk with dissolve
+
     r "I tried to end things civilly, but you've left me with no choice."
 
     n "I'm not going to let you lay a finger on him. We both know you wouldn't risk ruining your precious stuff."
@@ -329,7 +331,7 @@ label chapter2_boss_spare:
 
     stop sound
 
-    scene backgroundgym with darker
+    scene backgroundgym at darker
 
     show rise boss attack frown at left
     show jona depressed at right
@@ -409,7 +411,7 @@ label chapter2_boss_punish:
 
     j "Serves you right for meddling in things you don't understand."
 
-    scene backgroundgym with darker
+    scene backgroundgym at darker
 
     show sato annoyed
     show rise boss guard tears at left

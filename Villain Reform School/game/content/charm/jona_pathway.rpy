@@ -41,7 +41,7 @@ label Jona1:
     hide jona frustrated
     show jona relaxed
 
-    j "Just some sketchbook assignment my guardian gave me to ‘get to know me better'."
+    j "Just some sketchbook assignment my guardian gave me to 'get to know me better'."
 
     n "You're putting more effort into it than I would. Are you being graded on it or something?"
 
@@ -50,7 +50,7 @@ label Jona1:
 
     j "No... At least, I don't think so. She's an art teacher, so it's possible. I just figured I'd make it look nice since she wants to see it."
 
-    n "I just don't understand how Maimai thinks she can swoop in with this ‘mom' persona and it'll erase everything. Sure, she's nice to me, but she's still a known killer. It's weird, right?"
+    n "I just don't understand how Maimai thinks she can swoop in with this 'mom' persona and it'll erase everything. Sure, she's nice to me, but she's still a known killer. It's weird, right?"
 
     j "......"
 
@@ -76,7 +76,7 @@ label Jona1:
 
     "He shakes his head. I had the misfortune to meet his mom once. It was on a day he was supposed to go to the doctor and he forgot to go straight home."
     "I'd never seen someone so unkempt before, it was like she left her hair in a ponytail twenty-four seven."
-    "She brutally chewed him out in front of all of us and said our ‘stupid' club was a waste of time."
+    "She brutally chewed him out in front of all of us and said our 'stupid' club was a waste of time."
     
     n "Really? She seemed so possessive, I assumed she was some helicopter parent. I mean, mine were-"
 
@@ -93,7 +93,7 @@ label Jona1:
     show jona depressed
 
     j "It was a pretty long list. Some things contradicted each other."
-    j "Like I wasn't supposed to have friends at the house, but I was supposed to have, and I quote, a ‘social life'."
+    j "Like I wasn't supposed to have friends at the house, but I was supposed to have, and I quote, a 'social life'."
 
     hide jona depressed
 
@@ -408,7 +408,7 @@ label Jona2:
             show jona mad
 
             j "This place used to be a library, right?"
-            j "I bet it got broken during the renovations and some worker assumed it was ‘just a toy'."
+            j "I bet it got broken during the renovations and some worker assumed it was 'just a toy'."
 
             n "I'm looking this up, there's no way."
 
@@ -563,7 +563,7 @@ label Jona3:
 
             j "So I might benefit a little too, that means everyone wins."
 
-            n "And if your ‘sister' isn't cool with hanging out with your old murder buddies - me - what are you going to do?"
+            n "And if your 'sister' isn't cool with hanging out with your old murder buddies - me - what are you going to do?"
             n "You can't just ditch her after building up an elaborate lie like that. It would kill her all over again."
 
             j "It'd be better than trying to figure out what I'm going to do on my own."
@@ -636,7 +636,7 @@ label Jona3:
     
     j "There has to be something easier I can do. We only stay in the dorms for a short while, I'm really not looking forward to heading back in the winter with all the tenseness."
 
-    n "Have you thought about talking with ‘chairwoman' Amagi?"
+    n "Have you thought about talking with 'chairwoman' Amagi?"
 
     hide jona depressed
     show jona frustrated
@@ -701,7 +701,7 @@ label Jona4:
 
     j "Oh."
 
-    n "And last I checked, you dislike ‘people' problems, so go ingenting them for all the people around you?"
+    n "And last I checked, you dislike 'people' problems, so go ingenting them for all the people around you?"
 
     hide jona depressed
     show jona frustrated
@@ -831,7 +831,7 @@ label Jona4:
             n "It's not common for you to pick up on subtle social cues. I'm not denying it entirely, it just seems like an odd conclusion for you to come to solo."
 
             j "It wasn't any one person. Kids don't pull punches when they want to tear someone down. I mean, yeah, I'm a pretty literal person, but Odori helped me recognize certain phrases."
-            j "Worlds like ‘specially' aren't usually compliments if they come from your peers."
+            j "Worlds like 'specially' aren't usually compliments if they come from your peers."
             j "She said I'd get made fun of less if I hung out with you guys since you wanted to keep me around."
 
             n "That's a surprisingly harsh thing for her to say."
@@ -867,8 +867,8 @@ label Jona4:
 
             n "And the aura thing?"
 
-            j "I see the tone of people's voices as flashes of color. But it's not exactly ‘seeing' since the goggles can't filter it out. But I still see it?"
-            j "Calling it a Proficiency makes it seem cooler than it is and it makes for a great cover as a ‘Vision' Major."
+            j "I see the tone of people's voices as flashes of color. But it's not exactly 'seeing' since the goggles can't filter it out. But I still see it?"
+            j "Calling it a Proficiency makes it seem cooler than it is and it makes for a great cover as a 'Vision' Major."
 
             n "Is avoiding getting labeled as a Charisma Major really worth all this trouble?"
 
@@ -1065,7 +1065,7 @@ label Jona5:
 
             n "Nonono, like take her out. Apex is the reason everything went to shit. Once she's out of the question, it's all smooth sailing."
 
-            j "No. Nope, no, nuh uh. There's such a thing as personal responsibility. I'm pissed Apex is stirring up shit too, but ‘getting rid of her' isn't going to repair anything."
+            j "No. Nope, no, nuh uh. There's such a thing as personal responsibility. I'm pissed Apex is stirring up shit too, but 'getting rid of her' isn't going to repair anything."
             j "It just changes it. I thought you'd have figured that out from last time."
 
             n "Eliminating Estella Prep helped a lot of kids. We just haven't met them yet. It's the same with Apex. If we let her run loose, who knows what she'll do?"
@@ -1092,7 +1092,7 @@ label Jona5:
 
     j "Bwahahaha! Did you punch him too?"
 
-    n "...no, not like I ever could. He said I was on alert and he was going to be, and I quote, ‘keeping a closer eye on me'."
+    n "...no, not like I ever could. He said I was on alert and he was going to be, and I quote, 'keeping a closer eye on me'."
     n "The one cool thing about school was that I wasn't supposed to be grounded."
 
     j "You know we only give you a hard time because we're worried about you."

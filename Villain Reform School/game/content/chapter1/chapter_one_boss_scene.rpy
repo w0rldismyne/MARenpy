@@ -109,7 +109,7 @@ label chapter1_boss_scene:
 
         n "If you don't want to fight me, then let them go."
 
-        m "Sorry, but I don't exactly trust your ‘friends' right now."
+        m "Sorry, but I don't exactly trust your 'friends' right now."
 
         show jona depressed at left
 
@@ -318,7 +318,7 @@ label chapter1_boss_scene:
 
         show mariko cry
 
-        m "I promised, didn't I? ‘No matter what happens, I'll protect you.'"
+        m "I promised, didn't I? 'No matter what happens, I'll protect you.'"
         m "This is the only thing I can do right now."
 
         hide mariko cry

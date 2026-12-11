@@ -566,10 +566,10 @@ label chapter2_boss_battle_eye:
 label chapter2_boss_battle_encounter1:
     #Question
 
-    show rise boss guard talk with dissolve
     if rise_halfway == True:
         jump phone_events
 
+    show rise boss guard talk with dissolve
     $ question = questions.pop()
     $ encounter_questions -= 1
 

@@ -749,7 +749,7 @@ label Nanase4:
             show nanase sad2
 
             nk "I, well... I kept agreeing to do things I didn't want to do, and then got mad at the people who wanted me to do them."
-            nk "I kept hoping someone would tell me ‘no' for me. People don't work that way."
+            nk "I kept hoping someone would tell me 'no' for me. People don't work that way."
 
             n "Did you tell them no?"
 
@@ -1268,7 +1268,7 @@ label Nanase6:
 
     show nanase cry
 
-    nk "My entire goal was to be her until she could be herself again, but… even though she's awake, she still can't do anything without me."
+    nk "My entire goal was to be her until she could be herself again, but... even though she's awake, she still can't do anything without me."
     nk "I've been trying to figure out why this whole time."
 
     "She flips through the diary."
